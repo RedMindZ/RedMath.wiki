@@ -19,7 +19,7 @@ Returns the factorial of _x_.
 ***
 
 # Exponent(**double** _x_)
-Returns _e_ raised to the _x_ power
+Returns _e_ raised to the _x_ power.
 
 ### Parameters:
 * **double** _x_ : The power to raise _e_ to
@@ -27,10 +27,15 @@ Returns _e_ raised to the _x_ power
 ***
 
 # Exponent(**Complex** _z_)
-Returns _e_ raised to the complex _z_ power
+Returns _e_ raised to the complex _z_ power.
 
 ### Parameters:
 * **double** _z_ : The complex power to raise _e_ to
 
 ***
 
+# IntExponent(**int** _x_)
+Returns _e_ raised to the _x_ power. Faster then calculating the real exponent - Meant to be used in highly optimised environments.
+
+### Parameters:
+* **int** _x_ : The integer power to raise _e_ to
