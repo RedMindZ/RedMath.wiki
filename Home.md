@@ -3,7 +3,7 @@
 RedMath is a library that is meant to give you all the mathematical tools that you need.
 
 ## Currently supported features:
-### Algebra:
+### [Algebra](https://github.com/RedMindZ/RedMath/wiki/Algebra):
 * Real Powers
 * Factorial
 * Real And Complex Exponent (exp)
