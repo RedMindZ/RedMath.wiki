@@ -39,3 +39,11 @@ Returns _e_ raised to the _x_ power. Faster then calculating the real exponent -
 
 ### Parameters:
 * **int** _x_ : The integer power to raise _e_ to
+
+***
+
+# NaturalLogarithm(**double** _x_)
+Returns the natural logarithem of _x_ (ln(_x_)).
+
+### Parameters:
+* **double** _x_ : The value to solve the natural logarithem for
