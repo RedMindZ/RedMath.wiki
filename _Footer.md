@@ -1,5 +1,5 @@
-# Power(double b, double x)
-Returns b raised to the x power.
+# Power(**double** _b_, **double** _x_)
+Returns _b_ raised to the _x_ power.
 
 ### Parameters:
 * **double** _b_ : The base of the power
@@ -7,8 +7,15 @@ Returns b raised to the x power.
 
 ***
 
-# Factorial(uint x)
-Returns the factorial of x.
+# Factorial(**uint** _x_)
+Returns the factorial of _x_.
 
 ### Parameters:
 * **uint** _x_ : The value to get the factorial of
+
+***
+
+
+
+# Exponent(double x)
+Returns _e_ raised to the x power
