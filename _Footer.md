@@ -19,4 +19,12 @@ Returns the factorial of _x_.
 Returns _e_ raised to the _x_ power
 
 ### Parameters:
-* double _x_ : The power to raise _e_ to
+* **double** _x_ : The power to raise _e_ to
+
+***
+
+# Exponent(**Complex** _z_)
+Returns _e_ raised to the complex _z_ power
+
+### Parameters:
+* **double** _z_ : The complex power to raise _e_ to
