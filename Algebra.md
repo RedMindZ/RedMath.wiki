@@ -47,3 +47,16 @@ Returns the natural logarithem of _x_ (ln(_x_)).
 
 ### Parameters:
 * **double** _x_ : The value to solve the natural logarithem for
+
+***
+
+# Sign(**double** _x_)
+Returns the sign of _x_ :
+_x_ > 0 Returns 1
+_x_ < 0 Returns -1
+_x_ = 0 Returns 0
+
+### Parameters:
+* **double** _x_ : The number to get it's sign
+
+***
