@@ -1,0 +1,1 @@
+This class is meant to handle anything to do with real numbers
