@@ -5,6 +5,7 @@ Returns b raised to the x power.
 * **double** _b_: The base of the power
 * **double** _x_: The power to raise b to
 
+***
 
 # Factorial(uint x)
 Returns the factorial of x
