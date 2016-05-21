@@ -2,6 +2,8 @@
 
 RedMath is a library that is meant to give you all the mathematical tools that you need.
 
+**The library is currently in an alpha stage and the documentation may be incoplete or lacking**
+
 ## Currently supported features:
 ### [Algebra](https://github.com/RedMindZ/RedMath/wiki/Algebra):
 * Real Powers
