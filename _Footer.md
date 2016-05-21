@@ -15,7 +15,8 @@ Returns the factorial of _x_.
 
 ***
 
+# Exponent(**double** _x_)
+Returns _e_ raised to the _x_ power
 
-
-# Exponent(double x)
-Returns _e_ raised to the x power
+### Parameters:
+* double _x_ : The power to raise _e_ to
