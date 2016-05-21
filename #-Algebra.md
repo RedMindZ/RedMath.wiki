@@ -31,3 +31,6 @@ Returns _e_ raised to the complex _z_ power
 
 ### Parameters:
 * **double** _z_ : The complex power to raise _e_ to
+
+***
+
