@@ -18,12 +18,12 @@ The resulting matrix is:
 
 ***
 
-## Matrix(int rows, int cols)
+## Matrix(int _rows_, int _cols_)
 Creates a matrix with _rows_ rows and _cols_ columns
 
 ***
 
-## Matrix(double[,] data)
+## Matrix(double[,] _data_)
 Creates a matrix from the specified 2-dimensional array
 
 ### Example
