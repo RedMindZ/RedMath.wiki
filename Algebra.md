@@ -1,7 +1,7 @@
 This class is meant to handle anything to do with real numbers.
 It handles the simpler functions of mathematics e.g. Power, Root, Log, Floor, etc.
 
-# Power(**double** _b_, **double** _x_)
+## Power(**double** _b_, **double** _x_)
 Returns _b_ raised to the _x_ power.
 
 ### Parameters:
@@ -10,7 +10,7 @@ Returns _b_ raised to the _x_ power.
 
 ***
 
-# Factorial(**ulong** _x_)
+## Factorial(**ulong** _x_)
 Returns the factorial of _x_.
 
 ### Parameters:
@@ -18,7 +18,7 @@ Returns the factorial of _x_.
 
 ***
 
-# Exponent(**double** _x_)
+## Exponent(**double** _x_)
 Returns _e_ raised to the _x_ power.
 
 ### Parameters:
@@ -26,7 +26,7 @@ Returns _e_ raised to the _x_ power.
 
 ***
 
-# Exponent(**Complex** _z_)
+## Exponent(**Complex** _z_)
 Returns _e_ raised to the complex _z_ power.
 
 ### Parameters:
@@ -34,7 +34,7 @@ Returns _e_ raised to the complex _z_ power.
 
 ***
 
-# IntExponent(**int** _x_)
+## IntExponent(**int** _x_)
 Returns _e_ raised to the _x_ power. Faster then calculating the real exponent - Meant to be used in highly optimised environments.
 
 ### Parameters:
@@ -42,7 +42,7 @@ Returns _e_ raised to the _x_ power. Faster then calculating the real exponent -
 
 ***
 
-# NaturalLogarithm(**double** _x_)
+## NaturalLogarithm(**double** _x_)
 Returns the natural logarithem of _x_ (ln(_x_)).
 
 ### Parameters:
@@ -50,7 +50,7 @@ Returns the natural logarithem of _x_ (ln(_x_)).
 
 ***
 
-# Sign(**double** _x_)
+## Sign(**double** _x_)
 Returns the sign of _x_ :
 * _x_ > 0 Returns 1
 * _x_ < 0 Returns -1
@@ -61,7 +61,7 @@ Returns the sign of _x_ :
 
 ***
 
-# Max(**double** _a_, **double** _b_)
+## Max(**double** _a_, **double** _b_)
 Returns the larger number of the two.
 
 ### Parameters:
@@ -70,7 +70,7 @@ Returns the larger number of the two.
 
 ***
 
-# Min(**double** _a_, **double** _b_)
+## Min(**double** _a_, **double** _b_)
 Returns the smaller number of the two.
 
 ### Parameters:
@@ -79,7 +79,7 @@ Returns the smaller number of the two.
 
 ***
 
-# AGM(**double** _x_, **double** _y_)
+## AGM(**double** _x_, **double** _y_)
 Returns the Arithmetic–Geometric Mean.
 
 ### Parameters:
@@ -88,7 +88,7 @@ Returns the Arithmetic–Geometric Mean.
 
 ***
 
-# Round(**double** _x_)
+## Round(**double** _x_)
 Returns the number rounded.
 
 ### Parameters:
@@ -96,7 +96,7 @@ Returns the number rounded.
 
 ***
 
-# Ceiling(**double** _x_)
+## Ceiling(**double** _x_)
 Returns the number rounded up.
 
 ### Parameters:
@@ -104,7 +104,7 @@ Returns the number rounded up.
 
 ***
 
-# Floor(**double** _x_)
+## Floor(**double** _x_)
 Returns the number rounded down.
 
 ### Parameters:
@@ -112,14 +112,14 @@ Returns the number rounded down.
 
 ***
 
-# Absolute(**double** _x_)
+## Absolute(**double** _x_)
 Returns the absolute value of the given number.
 
 ### Parameters:
 * **double** _x_ : The number to get the absolute value of
 
 ***
-# IsPowerOfTwo(**ulong** _x_)
+## IsPowerOfTwo(**ulong** _x_)
 Returns a boolean that determines if the given number is a power of two.
 
 ### Parameters:
@@ -127,7 +127,7 @@ Returns a boolean that determines if the given number is a power of two.
 
 ***
 
-# NextGreaterPowerOfTwo(**int** _x_)
+## NextGreaterPowerOfTwo(**int** _x_)
 Returns the next greater power of two. If the _x_ is already a power of two, returns _x_.
 
 ### Parameters:
@@ -135,7 +135,7 @@ Returns the next greater power of two. If the _x_ is already a power of two, ret
 
 ***
 
-# SquareRoot(**double** _a_)
+## SquareRoot(**double** _a_)
 Returns the square root of _a_. Faster then NthRoot.
 
 ### Parameters:
@@ -143,7 +143,7 @@ Returns the square root of _a_. Faster then NthRoot.
 
 ***
 
-# NthRoot(**double** _a_, **double** _n_)
+## NthRoot(**double** _a_, **double** _n_)
 Returns the _n_-th root of _a_. 
 
 ### Parameters:
@@ -152,7 +152,7 @@ Returns the _n_-th root of _a_.
 
 ***
 
-# IntPower(**double** _b_, **int** _n_)
+## IntPower(**double** _b_, **int** _n_)
 Returns _b_ to the _n_ power
 
 ### Parameters:
@@ -161,7 +161,7 @@ Returns _b_ to the _n_ power
 
 ***
 
-# IntPower(**Complex** _b_, **int** _n_)
+## IntPower(**Complex** _b_, **int** _n_)
 Returns _b_ to the _n_ power
 
 ### Parameters:
