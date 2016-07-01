@@ -36,8 +36,11 @@ RedMath is a library that is meant to give you all the mathematical tools that y
 ### Utilities:
 * Real Function Plotting In Any Dimension
 
+### Linear Algebra
+* Vectors and vector operations (e.g. addition)
+* Matrices and matrix operations (e.g. multiplication)
+
 ## Planned Features:
-* Support Linear Algebra
 * Support Calculus
 * Support Complex Function Plotting
 * Support More Trigonometic Functions
