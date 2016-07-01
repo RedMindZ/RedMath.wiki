@@ -1,4 +1,4 @@
-**Namespace: RedMath**
+_**Namespace: RedMath**_
 
 This class is meant to handle all of the common mathematical functions that one may need.
 It handles the simpler functions in mathematics e.g. Power, Root, Log, Floor, etc.
