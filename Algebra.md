@@ -1,7 +1,7 @@
 **Namespace: RedMath**
 
-This class is meant to handle anything to do with real numbers.
-It handles the simpler functions of mathematics e.g. Power, Root, Log, Floor, etc.
+This class is meant to handle all of the common mathematical functions that one may need.
+It handles the simpler functions in mathematics e.g. Power, Root, Log, Floor, etc.
 
 ## Power(**double** _b_, **double** _x_)
 Returns _b_ raised to the _x_ power.
