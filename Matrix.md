@@ -21,6 +21,14 @@ The resulting matrix is:
 ## Matrix(int _rows_, int _cols_)
 Creates a matrix with _rows_ rows and _cols_ columns
 
+### Example
+`Matrix m = new Matrix(1, 2)`  
+The resulting matrix is:  
+
+|||
+|---|---|
+|0|0|
+
 ***
 
 ## Matrix(double[,] _data_)
